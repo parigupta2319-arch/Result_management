@@ -1,4 +1,4 @@
-# Result_management
+
 # 🎓 Student Result Management System
 
 A web-based **Student Result Management System** developed using **HTML, CSS, and PHP** that provides separate portals for **Students** and **Teachers**.
